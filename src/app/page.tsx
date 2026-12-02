@@ -59,6 +59,13 @@ export default function Home() {
         </h2>
         <div className="space-y-6">
           <WorkItem
+            company="backstory"
+            role="iphone app"
+            description="a daily photo journal. a photo shows what happened. your backstory is what it meant."
+            link="https://apps.apple.com/app/id6819214390"
+            linkLabel="app store"
+          />
+          <WorkItem
             company="rookie fund"
             role="memecoin trading fund"
             description="raised $25k+ from backers to trade memecoins."
