@@ -1,8 +1,14 @@
 import Link from "next/link";
+import { contactLd, jsonLdString, pageMetadata } from "@/lib/site";
 
 export const metadata = {
   title: "Contact — Parth",
   description: "Get in touch.",
+  ...pageMetadata({
+    title: "Contact — Parth",
+    description: "Get in touch.",
+    path: "/contact",
+  }),
 };
 
 const links = [
@@ -26,6 +32,10 @@ const links = [
 export default function ContactPage() {
   return (
     <div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdString(contactLd()) }}
+      />
       <Link
         href="/"
         className="text-sm text-muted hover:text-foreground transition-colors mb-8 inline-block"

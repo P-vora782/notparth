@@ -1,8 +1,14 @@
 import Link from "next/link";
+import { callLd, jsonLdString, pageMetadata } from "@/lib/site";
 
 export const metadata = {
   title: "Call — Parth",
   description: "Book a call with Parth.",
+  ...pageMetadata({
+    title: "Call — Parth",
+    description: "Book a call with Parth.",
+    path: "/call",
+  }),
 };
 
 const CALENDLY_URL =
@@ -11,6 +17,10 @@ const CALENDLY_URL =
 export default function CallPage() {
   return (
     <div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdString(callLd()) }}
+      />
       <Link
         href="/"
         className="text-sm text-muted hover:text-foreground transition-colors"

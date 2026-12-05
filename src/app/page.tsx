@@ -1,9 +1,16 @@
 import Link from "next/link";
 import Oneko from "@/components/Oneko";
+import { homeLd, jsonLdString } from "@/lib/site";
+
+export const metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdString(homeLd()) }}
+      />
       <Oneko />
       {/* hero */}
       <section className="mb-12">

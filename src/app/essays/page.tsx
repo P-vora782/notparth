@@ -1,9 +1,15 @@
 import Link from "next/link";
 import { getEssays } from "@/lib/content";
+import { essaysLd, jsonLdString, pageMetadata } from "@/lib/site";
 
 export const metadata = {
   title: "Essays — Parth",
   description: "Longer thoughts on crypto, markets, the internet, and life.",
+  ...pageMetadata({
+    title: "Essays — Parth",
+    description: "Longer thoughts on crypto, markets, the internet, and life.",
+    path: "/essays",
+  }),
 };
 
 export const revalidate = 86400;
@@ -13,6 +19,10 @@ export default async function EssaysPage() {
 
   return (
     <div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdString(essaysLd(essays)) }}
+      />
       <Link
         href="/"
         className="text-sm text-muted hover:text-foreground transition-colors mb-8 inline-block"

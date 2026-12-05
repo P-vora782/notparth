@@ -4,6 +4,16 @@ import type { NextConfig } from "next";
 const DASHBOARD = "https://mat-threads-dashboard.vercel.app";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.notparth.com" }],
+        destination: "https://notparth.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async rewrites() {
     return [
       { source: "/threads/:path*", destination: `${DASHBOARD}/threads/:path*` },

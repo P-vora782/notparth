@@ -2,6 +2,7 @@ import { getEssay, getEssays } from "@/lib/content";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { essayLd, isoDate, jsonLdString, pageMetadata } from "@/lib/site";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -21,6 +22,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${essay.title} — Parth`,
     description: essay.description,
+    ...pageMetadata({
+      title: `${essay.title} — Parth`,
+      description: essay.description,
+      path: `/essays/${essay.slug}`,
+      publishedTime: isoDate(essay.date),
+    }),
   };
 }
 
@@ -31,6 +38,10 @@ export default async function EssayPage({ params }: Props) {
 
   return (
     <article>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdString(essayLd(essay)) }}
+      />
       <Link
         href="/essays"
         className="text-sm text-muted hover:text-foreground transition-colors mb-8 inline-block"
