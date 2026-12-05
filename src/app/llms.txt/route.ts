@@ -35,6 +35,7 @@ export async function GET() {
     "## pages",
     "",
     `- [home](${absoluteUrl("/")}): about parth, what he is building and what he has worked on`,
+    `- [about](${absoluteUrl("/about")}): who parth vora is, what he does now, where he started and what he has worked on`,
     `- [essays](${absoluteUrl("/essays")}): longer thoughts on crypto, markets, the internet, and life`,
     `- [contact](${absoluteUrl("/contact")}): ways to get in touch`,
     `- [call](${absoluteUrl("/call")}): book a call with parth`,

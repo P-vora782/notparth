@@ -163,6 +163,12 @@ export default function Home() {
             experiments
           </a>
           <Link
+            href="/about"
+            className="hover:text-foreground transition-colors"
+          >
+            about
+          </Link>
+          <Link
             href="/essays"
             className="hover:text-foreground transition-colors"
           >
