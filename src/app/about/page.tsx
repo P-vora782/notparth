@@ -165,6 +165,18 @@ export default function AboutPage() {
           <Link href="/essays" className={link}>
             all essays
           </Link>
+          {" "}&middot;{" "}
+          <Link href="/guides/threads-app-marketing" className={link}>
+            guide to threads app marketing
+          </Link>
+          {" "}&middot;{" "}
+          <Link href="/case-studies/threads-app-growth" className={link}>
+            mat case study
+          </Link>
+          {" "}&middot;{" "}
+          <Link href="/ios-app-marketing" className={link}>
+            ios app marketing
+          </Link>
         </p>
       </section>
 

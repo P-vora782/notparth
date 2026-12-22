@@ -78,6 +78,13 @@ export default async function EssayPage({ params }: Props) {
           className="underline underline-offset-2 hover:text-foreground transition-colors"
         >
           about parth
+        </Link>{" "}
+        &middot;{" "}
+        <Link
+          href="/ios-app-marketing"
+          className="underline underline-offset-2 hover:text-foreground transition-colors"
+        >
+          ios app marketing
         </Link>
       </p>
     </article>

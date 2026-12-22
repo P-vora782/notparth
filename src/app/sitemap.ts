@@ -17,6 +17,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: isoDate(essay.date),
     })),
     { url: absoluteUrl("/about"), lastModified: "2026-12-22" },
+    { url: absoluteUrl("/ios-app-marketing"), lastModified: "2026-12-22" },
+    { url: absoluteUrl("/guides/threads-app-marketing"), lastModified: "2026-12-22" },
+    { url: absoluteUrl("/case-studies/threads-app-growth"), lastModified: "2026-12-22" },
     { url: absoluteUrl("/contact") },
     { url: absoluteUrl("/call") },
   ];
