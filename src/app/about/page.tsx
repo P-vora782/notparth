@@ -11,8 +11,8 @@ import {
 
 const TITLE = "About Parth Vora";
 const DESCRIPTION =
-  "who parth vora is, what he builds now, where he started and what he has worked on.";
-const UPDATED = "2026-12-05";
+  "who parth vora is: an ios app growth marketer from ahmedabad, india. what he does now, where he started and what he has worked on.";
+const UPDATED = "2026-12-22";
 
 export const metadata = {
   title: TITLE,
@@ -24,7 +24,7 @@ export const metadata = {
 const faq = [
   {
     q: "who is parth vora?",
-    a: "i'm parth vora, a builder and marketer from ahmedabad, india. i build small iphone apps and run distribution for apps, mostly on threads and x. since 2021 i have worked in crypto across growth, partnerships and experiments.",
+    a: "i'm parth vora, an ios app growth marketer and builder from ahmedabad, india. i do ios app growth marketing, mostly on threads and x, and build small ios apps of my own. since 2021 i have worked in crypto across growth, partnerships and experiments.",
   },
   {
     q: "what does parth do now?",
@@ -36,7 +36,7 @@ const faq = [
   },
   {
     q: "what is parth known for?",
-    a: "getting iphone apps their first users without ads. with rahul bhadoriya i ran distribution for mat, his photo widget app, which got 12,000 users from threads in 90 days with zero ad spend. i also run six threads accounts from india that have crossed 1m impressions.",
+    a: "ios app marketing without ads: getting ios apps their first users. with rahul bhadoriya i ran distribution for mat, his photo widget app, which got 12,000 users from threads in 90 days with zero ad spend. i also run six threads accounts from india that have crossed 1m impressions.",
   },
 ];
 

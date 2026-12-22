@@ -1,6 +1,5 @@
 import { getEssays } from "@/lib/content";
 import {
-  HOME_DESCRIPTION,
   PERSON_LOCATION,
   PERSON_NAME,
   absoluteUrl,
@@ -12,7 +11,7 @@ import {
 // Same as the essays pages, so new Substack essays show up.
 export const revalidate = 86400;
 
-// Sentences from the about section on the home page.
+// Sentences from the about section on the home page, plus what he does now.
 const ABOUT = [
   "i started trading the indian stock market at 17.",
   "built a trading community with 150k+ members.",
@@ -20,6 +19,7 @@ const ABOUT = [
   "since then i have worked across growth, partnerships, and experiments in the ecosystem.",
   "i am interested in how markets, incentives, and internet communities reshape power.",
   "these days i build small iphone apps.",
+  "i do ios app growth marketing: getting ios apps their first users without ads, mostly on threads and x.",
 ];
 
 export async function GET() {
@@ -28,7 +28,7 @@ export async function GET() {
   const lines = [
     "# parth vora",
     "",
-    `> Personal site of ${PERSON_NAME}, ${PERSON_LOCATION}: ${HOME_DESCRIPTION}`,
+    `> Personal site of ${PERSON_NAME}, an iOS app growth marketer from ${PERSON_LOCATION} (organic distribution on Threads and X).`,
     "",
     ABOUT.join(" "),
     "",

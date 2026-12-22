@@ -3,13 +3,20 @@ import type { Essay } from "./content";
 
 export const SITE_URL = "https://notparth.com";
 export const SITE_NAME = "parth";
-export const HOME_UPDATED = "2026-12-02";
+export const HOME_UPDATED = "2026-12-22";
 
 export const PERSON_NAME = "Parth Vora";
 export const PERSON_LOCATION = "Ahmedabad, India";
 export const HOME_DESCRIPTION = "based in ahmedabad, building for the world.";
+// For search engines and link previews; HOME_DESCRIPTION is the visible line.
+export const SEARCH_TITLE = "parth vora — ios app growth marketer";
+export const SEARCH_DESCRIPTION =
+  "parth vora is an ios app growth marketer from ahmedabad, india. organic distribution on threads and x: 12,000 users for one app in 90 days with zero ad spend.";
 export const PROFILES = [
   "https://x.com/parthvora",
+  "https://www.threads.com/@notparthhhhh",
+  "https://www.linkedin.com/in/vora-parth",
+  "https://github.com/P-vora782",
   "https://t.me/parthvora",
   "https://0xparthvora.substack.com",
 ];
@@ -65,7 +72,7 @@ export function pageMetadata({
       images: [OG_IMAGE],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       creator: "@parthvora",
       title,
       description,
@@ -104,6 +111,16 @@ export function personLd(): JsonLd {
     "@id": PERSON_ID,
     name: PERSON_NAME,
     url: absoluteUrl("/"),
+    jobTitle: "iOS App Growth Marketer",
+    description:
+      "iOS app growth marketer from Ahmedabad, India, who gets iOS apps their first users through organic distribution on Threads and X.",
+    knowsAbout: [
+      "iOS app marketing",
+      "iOS app growth",
+      "Threads marketing",
+      "organic app distribution",
+      "UGC app marketing",
+    ],
     homeLocation: { "@type": "Place", name: PERSON_LOCATION },
     sameAs: PROFILES,
   };

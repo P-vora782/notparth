@@ -1,7 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import { HOME_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
+import {
+  SEARCH_DESCRIPTION,
+  SEARCH_TITLE,
+  SITE_NAME,
+  SITE_URL,
+} from "@/lib/site";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -10,20 +15,20 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "parth vora", template: "%s" },
-  description: HOME_DESCRIPTION,
+  title: { default: SEARCH_TITLE, template: "%s" },
+  description: SEARCH_DESCRIPTION,
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
-    title: "parth vora",
-    description: HOME_DESCRIPTION,
+    title: SEARCH_TITLE,
+    description: SEARCH_DESCRIPTION,
     url: "/",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     creator: "@parthvora",
-    title: "parth vora",
-    description: HOME_DESCRIPTION,
+    title: SEARCH_TITLE,
+    description: SEARCH_DESCRIPTION,
   },
 };
 

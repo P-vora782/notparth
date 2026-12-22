@@ -63,6 +63,23 @@ export default async function EssayPage({ params }: Props) {
       </header>
 
       <div className="prose" dangerouslySetInnerHTML={{ __html: essay.html }} />
+
+      <p className="text-sm text-muted mt-12 pt-8 border-t border-border">
+        &larr;{" "}
+        <Link
+          href="/essays"
+          className="underline underline-offset-2 hover:text-foreground transition-colors"
+        >
+          all essays
+        </Link>{" "}
+        &middot;{" "}
+        <Link
+          href="/about"
+          className="underline underline-offset-2 hover:text-foreground transition-colors"
+        >
+          about parth
+        </Link>
+      </p>
     </article>
   );
 }
